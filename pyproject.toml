@@ -1,0 +1,20 @@
+[project]
+name = "streaming-lakehouse-aws"
+version = "1.0.0"
+description = "Real-time e-commerce lakehouse: Kafka, Spark Structured Streaming, Delta Lake on S3"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.ruff.lint.isort]
+known-third-party = ["airflow"]

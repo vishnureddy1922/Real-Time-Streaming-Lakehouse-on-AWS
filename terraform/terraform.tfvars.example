@@ -1,0 +1,8 @@
+project     = "streaming-lakehouse"
+environment = "dev"
+region      = "us-east-1"
+
+# Managed Kafka is billed hourly; leave off unless you need it.
+enable_msk             = false
+msk_subnet_ids         = []
+msk_security_group_ids = []
