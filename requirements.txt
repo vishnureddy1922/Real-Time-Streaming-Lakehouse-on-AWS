@@ -1,5 +1,5 @@
 pyspark==3.5.3
 delta-spark==3.2.1
-great_expectations==1.2.4
+great_expectations==1.7.0
 confluent-kafka==2.6.1
 Faker==30.8.2
